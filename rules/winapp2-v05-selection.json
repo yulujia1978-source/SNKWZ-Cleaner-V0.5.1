@@ -1,0 +1,22 @@
+[
+  {
+    "Section": "Windows Temporary Files *",
+    "Key": "FileKey10",
+    "Expected": "%WinDir%\\TEMP|*|RECURSE",
+    "Name": "Windows Temp nested temporary files",
+    "DetectFile": "%WinDir%\\Temp",
+    "Target": "%WinDir%\\Temp|*.tmp|RECURSE",
+    "MinAge": 30, "MinDepth": 1, "Depth": 2, "Tier": "B",
+    "Process": "msiexec;SetupHost;TiWorker;TrustedInstaller"
+  },
+  {
+    "Section": "AMD *",
+    "Key": "FileKey3",
+    "Expected": "%LocalAppData%\\AMD\\cn|*.log",
+    "Name": "AMD Radeon diagnostics",
+    "DetectFile": "%LocalAppData%\\AMD\\cn",
+    "Target": "%LocalAppData%\\AMD\\cn|*.log",
+    "MinAge": 30, "Depth": 0, "Tier": "B",
+    "Process": "RadeonSoftware;AMDRSServ;cncmd"
+  }
+]

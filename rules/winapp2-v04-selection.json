@@ -1,0 +1,122 @@
+[
+  {
+    "Section": "Tencent WeChat *",
+    "Key": "FileKey3",
+    "Expected": "%AppData%\\Tencent\\WeChat\\Log|*|RECURSE",
+    "Name": "WeChat legacy diagnostics review",
+    "DetectFile": "%AppData%\\Tencent\\WeChat",
+    "Target": "%AppData%\\Tencent\\WeChat\\Log|*.log;*.xlog|RECURSE",
+    "MinAge": 30,
+    "Tier": "C",
+    "Process": "",
+    "Depth": 1
+  },
+  {
+    "Section": "Tencent WeChat *",
+    "Key": "FileKey6",
+    "Expected": "%LocalAppData%\\Tencent\\BrowsingService\\wechat|*.log",
+    "Name": "WeChat browsing diagnostics review",
+    "DetectFile": "%LocalAppData%\\Tencent\\BrowsingService\\wechat",
+    "Target": "%LocalAppData%\\Tencent\\BrowsingService\\wechat|*.log",
+    "MinAge": 30,
+    "Tier": "C",
+    "Process": "",
+    "Depth": 0
+  },
+  {
+    "Section": "Telegram Desktop *",
+    "Key": "FileKey4",
+    "Expected": "%AppData%\\Telegram Desktop\\tupdates\\Temp|*|RECURSE",
+    "Name": "Telegram update residue review",
+    "DetectFile": "%AppData%\\Telegram Desktop",
+    "Target": "%AppData%\\Telegram Desktop\\tupdates\\Temp|*.tmp|RECURSE",
+    "MinAge": 45,
+    "Tier": "C",
+    "Process": "",
+    "Depth": 2
+  },
+  {
+    "Section": "Microsoft Visual Studio *",
+    "Key": "FileKey9",
+    "Expected": "%LocalAppData%\\Microsoft\\VisualStudio\\SettingsLogs|*|RECURSE",
+    "Name": "Visual Studio settings logs",
+    "DetectFile": "%LocalAppData%\\Microsoft\\VisualStudio",
+    "Target": "%LocalAppData%\\Microsoft\\VisualStudio\\SettingsLogs|*.log|RECURSE",
+    "MinAge": 30,
+    "Tier": "B",
+    "Process": "devenv;VSIXInstaller;vs_installer",
+    "Depth": 2
+  },
+  {
+    "Section": "Adobe Camera Raw *",
+    "Key": "FileKey1",
+    "Expected": "%AppData%\\Adobe\\CameraRaw\\Logs|*",
+    "Name": "Camera Raw logs",
+    "DetectFile": "%AppData%\\Adobe\\CameraRaw",
+    "Target": "%AppData%\\Adobe\\CameraRaw\\Logs|*.log",
+    "MinAge": 21,
+    "Tier": "B",
+    "Process": "Photoshop;Lightroom;LightroomClassic;Bridge",
+    "Depth": 0
+  },
+  {
+    "Section": "Epic Games Launcher *",
+    "Key": "FileKey2",
+    "Expected": "%LocalAppData%\\Epic Games\\Epic Online Services\\EOSInstaller\\Logs|*",
+    "Name": "Epic Online Services installer logs",
+    "DetectFile": "%LocalAppData%\\Epic Games\\Epic Online Services",
+    "Target": "%LocalAppData%\\Epic Games\\Epic Online Services\\EOSInstaller\\Logs|*.log",
+    "MinAge": 30,
+    "Tier": "B",
+    "Process": "EpicGamesLauncher;EpicOnlineServices;msiexec",
+    "Depth": 0
+  },
+  {
+    "Section": "Discord *",
+    "Key": "FileKey11",
+    "Expected": "%LocalAppData%\\Discord*|*.log",
+    "Name": "Discord updater logs",
+    "DetectFile": "%LocalAppData%\\Discord",
+    "Target": "%LocalAppData%\\Discord|*.log",
+    "MinAge": 30,
+    "Tier": "B",
+    "Process": "Discord;DiscordCanary;DiscordPTB;Update",
+    "Depth": 0
+  },
+  {
+    "Section": "Zoom *",
+    "Key": "FileKey13",
+    "Expected": "%AppData%\\Zoom\\Reports|*",
+    "Name": "Zoom crash report dumps",
+    "DetectFile": "%AppData%\\Zoom",
+    "Target": "%AppData%\\Zoom\\Reports|*.dmp",
+    "MinAge": 21,
+    "Tier": "B",
+    "Process": "Zoom;zTscoder",
+    "Depth": 0
+  },
+  {
+    "Section": "Battle.net *",
+    "Key": "FileKey17",
+    "Expected": "%ProgramData%\\Battle.net_components\\battlenet_helpersvc\\Logs|*",
+    "Name": "Battle.net service logs",
+    "DetectFile": "%ProgramData%\\Battle.net_components",
+    "Target": "%ProgramData%\\Battle.net_components\\battlenet_helpersvc\\Logs|*.log",
+    "MinAge": 30,
+    "Tier": "B",
+    "Process": "Battle.net;Agent;battlenet_helpersvc",
+    "Depth": 0
+  },
+  {
+    "Section": "VLC Media Player *",
+    "Key": "FileKey3",
+    "Expected": "%AppData%\\vlc\\crashdump*|*",
+    "Name": "VLC diagnostic archive review",
+    "DetectFile": "%AppData%\\vlc",
+    "Target": "%AppData%\\vlc\\crashdump|*.dmp;*.log",
+    "MinAge": 30,
+    "Tier": "C",
+    "Process": "",
+    "Depth": 0
+  }
+]

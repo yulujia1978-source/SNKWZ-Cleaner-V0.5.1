@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SNKWZ Cleaner</AssemblyName>
+    <Version>0.5.1</Version>
+    <ApplicationIcon>SNKWZ.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="SNKWZ.ico" />
+    <EmbeddedResource Include="rules/Winapp2-reviewed.ini;rules/Winapp2-v04-narrowed.ini;rules/Cleanup-v05.ini;rules/Winapp2-v05-narrowed.ini" />
+    <Content Include="rules/Winapp2-reviewed.ini;rules/Winapp2-v04-narrowed.ini;rules/Cleanup-v05.ini;rules/Winapp2-v05-narrowed.ini" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+[
+  {
+    "Rule": "Windows Temp nested temporary files",
+    "Target": "%WinDir%\\Temp",
+    "PositiveName": "fixture.tmp",
+    "NegativeName": "AGENTS.md",
+    "MinAge": 30,
+    "MinDepth": 1,
+    "MaxDepth": 2,
+    "Exclusions": [],
+    "Process": "msiexec;SetupHost;TiWorker;TrustedInstaller"
+  },
+  {
+    "Rule": "AMD Radeon diagnostics",
+    "Target": "%LocalAppData%\\AMD\\cn",
+    "PositiveName": "fixture.log",
+    "NegativeName": "AGENTS.md",
+    "MinAge": 30,
+    "MinDepth": 0,
+    "MaxDepth": 0,
+    "Exclusions": [],
+    "Process": "RadeonSoftware;AMDRSServ;cncmd"
+  }
+]
